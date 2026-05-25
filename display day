@@ -1,0 +1,17 @@
+// WAP to input three number of day and display 
+#include <stdio.h>
+int main()
+{
+    int day1, day2, day3;
+     printf("Enter first day number: ");
+    scanf("%d", &day1);
+ printf("Enter second day number: ");
+    scanf("%d", &day2);
+     printf("Enter third day number: ");
+    scanf("%d", &day3);
+ printf("Day 1 = %d\n", day1);
+    printf("Day 2 = %d\n", day2);
+    printf("Day 3 = %d\n", day3);
+
+    return 0;
+}
